@@ -33,4 +33,4 @@ externalPort = 80
 NOTIFY_EMAIL = "felipezhen@gmail.com"
 PEGAPLANTAO_EMAIL = "felipezhen@gmail.com"
 GMAIL_USER = "felipezhen@gmail.com"
-CHECK_INTERVAL_MINUTES = "5"
+CHECK_INTERVAL_MINUTES = "2"
