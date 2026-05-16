@@ -26,3 +26,11 @@ externalPort = 8080
 [[ports]]
 localPort = 8081
 externalPort = 80
+
+[userenv]
+
+[userenv.shared]
+NOTIFY_EMAIL = "felipezhen@gmail.com"
+PEGAPLANTAO_EMAIL = "felipezhen@gmail.com"
+GMAIL_USER = "felipezhen@gmail.com"
+CHECK_INTERVAL_MINUTES = "5"
